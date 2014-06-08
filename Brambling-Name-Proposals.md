@@ -19,3 +19,11 @@ Add names to the list or add comments to names at will.
 * Hands Four
   * sugg. Zoë Madonna
   * prob too contra specific
+
+## Similar System Names
+
+Here are the names of some products that are similar, for inspiration:
+
+* OpenDance
+* Eventbrite
+* Event Espresso
