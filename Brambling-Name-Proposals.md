@@ -7,14 +7,14 @@ Add names to the list or add comments to names at will.
 * Dance House
 * Dance Hub
 * Join The Dance 
-* * sugg. Emma Anderson
+  * sugg. Emma Anderson
 * Cheek2Cheek
-* * sugg. Hillary Carter
+  * sugg. Hillary Carter
 * Enough Room To Swing
-* * sugg. Hillary Carter
+  * sugg. Hillary Carter
 * Petronella
-* * sugg. Zoë Madonna
-* * prob too contra specific
+  * sugg. Zoë Madonna
+  * prob too contra specific
 * Hands Four
-* * sugg. Zoë Madonna
-* * prob too contra specific
+  * sugg. Zoë Madonna
+  * prob too contra specific
