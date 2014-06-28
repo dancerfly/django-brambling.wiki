@@ -2,9 +2,11 @@ Add names to the list or add comments to names at will.
 
 * Brambling
 * Barmbling
+* Barmble Barmble Barmble
 * Dance Hall
   * My suggestion and my personal favorite. It's descriptive and simple, but also evocative. - Harris
 * Dance Dance Registration
+* Dance Registration Tool
 * Dance House
 * Dance Hub
 * Join The Dance 
