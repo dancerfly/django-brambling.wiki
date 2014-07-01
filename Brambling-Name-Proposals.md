@@ -29,3 +29,4 @@ Here are the names of some products that are similar, for inspiration:
 * OpenDance
 * Eventbrite
 * Event Espresso
+* SwingDirector and CountryDanceDirector
