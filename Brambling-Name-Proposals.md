@@ -1,3 +1,12 @@
+## Serious Contenders
+* Dance Hall
+* Dance Dance Registration
+* ????
+* Profit
+
+
+## The Whole List
+
 Add names to the list or add comments to names at will.
 
 * Brambling
