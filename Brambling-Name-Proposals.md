@@ -1,5 +1,6 @@
 ## Serious Contenders
 * Dance Hall
+* Dance Hub
 * Dance Dance Registration
 * ????
 * Profit
