@@ -3,6 +3,12 @@
 * Dance Hub
 * Dance Dance Registration
 * Dance Dart
+* Dance Pad
+* Danceasaurus (Dancesaurus? Dansasaurus? Come on, it's cuuute.)
+* Dancespring
+* Dancely
+* Dodo Dance (I'm into extinct animals, I guess)
+* Dancefly
 * ????
 * Profit
 
