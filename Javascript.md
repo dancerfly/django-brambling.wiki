@@ -30,6 +30,6 @@ A lot of early Brambling javascript is written using [jQuery](http://jquery.com/
 
 ## Ractive, Backbone, and MVC
 
-The high level overview of how we want these technologies to interact can be looked at through the lens of the (Model-View-Controller)[http://c2.com/cgi/wiki?ModelViewController] design pattern. Backbone should be responsible for the definition of "Models" which handle data storage, manipulation, and syncing back to the server. Ractive _templates_ are the "Views" that handle displaying data and receiving input. Ractive _components_ are the controllers that mediate between the views and the models, handling any necessary logic between them.
+The high level overview of how we want these technologies to interact can be looked at through the lens of the [Model-View-Controller](http://c2.com/cgi/wiki?ModelViewController) design pattern. Backbone should be responsible for the definition of "Models" which handle data storage, manipulation, and syncing back to the server. Ractive _templates_ are the "Views" that handle displaying data and receiving input. Ractive _components_ are the controllers that mediate between the views and the models, handling any necessary logic between them.
 
 Because this is a web-based application we also need "Routers" which map URLs to certain sections of the application. Backbone provides those.
