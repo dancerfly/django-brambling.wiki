@@ -34,6 +34,6 @@ The high level overview of how we want these technologies to interact can be loo
 
 Because this is a web-based application we also need "Routers" which map URLs to certain sections of the application. Backbone provides those.
 
-This chart provided by the Backbone documentation is educational:
+This chart provided by the [Backbone documentation](http://backbonejs.org/) is educational, though it omits the controller mediating between the model and the view:
 
 ![Chart illustrating MVC design pattern](http://backbonejs.org/docs/images/intro-model-view.svg)
